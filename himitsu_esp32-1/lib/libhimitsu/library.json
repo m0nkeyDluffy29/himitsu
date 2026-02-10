@@ -1,0 +1,22 @@
+{
+  "name": "libhimitsu",
+  "version": "2.0.0",
+  "description": "Himitsu Protocol Core Library for ESP32",
+  "keywords": ["encryption", "protocol", "esp32", "security"],
+  "authors": [
+    {
+      "name": "Himitsu Team"
+    }
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/hakaitech/himitsu",
+  "dependencies": {
+    "ArduinoJson": "^6.21.3"
+  },
+  "frameworks": ["arduino", "espidf"],
+  "platforms": ["espressif32"],
+  "build": {
+    "includeDir": "include",
+    "srcDir": "src"
+  }
+}
